@@ -1,0 +1,155 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Icon from '../components/Icon.astro';
+import CtaBand from '../components/CtaBand.astro';
+import data from '../data/data.json';
+const { home, services, projects, testimonials } = data;
+---
+<Layout>
+  <!-- HERO -->
+  <section class="relative overflow-hidden bg-gradient-to-br from-charcoal-800 via-charcoal to-charcoal-900 text-white">
+    <div class="absolute -right-32 -top-32 h-[28rem] w-[28rem] rounded-full bg-brand opacity-20 blur-3xl"></div>
+    <div class="container relative z-10 grid items-center gap-12 py-24 md:grid-cols-2">
+      <div>
+        <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">
+          {home.hero.titleLead} <span class="text-brand">{home.hero.titleAccent}</span>
+        </h1>
+        <p class="mt-5 max-w-xl text-lg text-gray-300">{home.hero.subtitle}</p>
+        <div class="mt-8 flex flex-wrap gap-4">
+          <a href={home.hero.primaryCta.href} class="rounded-full bg-brand px-7 py-3.5 font-semibold text-white transition hover:bg-brand-dark">{home.hero.primaryCta.label}</a>
+          <a href={home.hero.secondaryCta.href} class="rounded-full border-2 border-white/50 px-7 py-3.5 font-semibold text-white transition hover:bg-white hover:text-charcoal-900">{home.hero.secondaryCta.label}</a>
+        </div>
+      </div>
+      <div class="hidden md:block">
+        <div class="rounded-2xl bg-white/95 p-8 shadow-2xl ring-1 ring-white/10">
+          <img src={home.hero.image} alt={home.hero.imageAlt} class="w-full h-[300px] object-contain" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="border-b border-gray-100 bg-white">
+    <div class="container grid grid-cols-2 gap-6 py-10 md:grid-cols-4">
+      {home.stats.map((s) => (
+        <div class="text-center">
+          <div class="text-3xl md:text-4xl font-extrabold text-brand">{s.value}</div>
+          <div class="mt-1 text-sm text-gray-500">{s.label}</div>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <!-- INTRO / ABOUT -->
+  <section class="bg-brand-soft/40">
+    <div class="container grid items-center gap-14 py-20 md:grid-cols-2">
+      <div>
+        <div class="rounded-2xl bg-white p-8 shadow-xl">
+          <img src={home.intro.image} alt={home.intro.imageAlt} class="w-full h-[300px] object-contain" />
+        </div>
+      </div>
+      <div>
+        <p class="text-xs font-semibold uppercase tracking-[0.14em] text-brand">{home.intro.eyebrow}</p>
+        <h2 class="mt-3 text-3xl md:text-4xl font-bold text-charcoal-900">{home.intro.title}</h2>
+        {home.intro.body.map((p) => <p class="mt-4 text-gray-600">{p}</p>)}
+        <div class="mt-6 rounded-xl border-l-4 border-brand bg-charcoal-900 px-6 py-5 font-semibold text-white">
+          Happy Clients = Happy Employees = Happy <span class="text-brand">Vamika Digital</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="bg-white">
+    <div class="container py-20 text-center">
+      <p class="text-xs font-semibold uppercase tracking-[0.14em] text-brand">{services.eyebrow}</p>
+      <h2 class="mt-3 text-3xl md:text-4xl font-bold text-charcoal-900">{services.title}</h2>
+      <p class="mx-auto mt-3 max-w-xl text-gray-500">{services.subtitle}</p>
+      <div class="mt-12 grid gap-6 text-left md:grid-cols-3">
+        {services.items.slice(0, 6).map((s) => (
+          <div class="group rounded-2xl border border-gray-100 p-8 transition hover:-translate-y-1.5 hover:border-transparent hover:shadow-xl">
+            <div class="flex h-14 w-14 items-center justify-center rounded-xl bg-brand-soft text-brand"><Icon name={s.icon} /></div>
+            <h3 class="mt-5 text-lg font-semibold text-charcoal-900">{s.title}</h3>
+            <p class="mt-2 text-sm text-gray-600">{s.body}</p>
+          </div>
+        ))}
+      </div>
+      <a href="/services" class="mt-10 inline-flex items-center gap-2 font-semibold text-brand hover:gap-3 transition-all">
+        View all services <Icon name="arrow" class="w-5 h-5" />
+      </a>
+    </div>
+  </section>
+
+  <!-- PROJECTS PREVIEW -->
+  <section class="bg-brand-soft/40">
+    <div class="container py-20 text-center">
+      <p class="text-xs font-semibold uppercase tracking-[0.14em] text-brand">{projects.eyebrow}</p>
+      <h2 class="mt-3 text-3xl md:text-4xl font-bold text-charcoal-900">{projects.title}</h2>
+      <p class="mx-auto mt-3 max-w-xl text-gray-500">{projects.subtitle}</p>
+      <div class="mt-12 grid gap-6 text-left sm:grid-cols-2 lg:grid-cols-3">
+        {projects.items.slice(0, 6).map((p) => (
+          <a href={p.url} target="_blank" rel="noopener noreferrer" class="group overflow-hidden rounded-2xl border border-gray-100 bg-white transition hover:shadow-xl">
+            <div class="aspect-[16/10] overflow-hidden bg-gray-100">
+              <img src={p.image} alt={p.name} class="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
+            </div>
+            <div class="p-5">
+              <span class="text-xs font-semibold uppercase tracking-wide text-brand">{p.category}</span>
+              <h3 class="mt-1 font-semibold text-charcoal-900">{p.name}</h3>
+            </div>
+          </a>
+        ))}
+      </div>
+      <a href="/projects" class="mt-10 inline-flex items-center gap-2 font-semibold text-brand hover:gap-3 transition-all">
+        See all projects <Icon name="arrow" class="w-5 h-5" />
+      </a>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="bg-white">
+    <div class="container py-20 text-center">
+      <p class="text-xs font-semibold uppercase tracking-[0.14em] text-brand">{testimonials.eyebrow}</p>
+      <h2 class="mt-3 text-3xl md:text-4xl font-bold text-charcoal-900">{testimonials.title}</h2>
+      <p class="mx-auto mt-3 max-w-xl text-gray-500">{testimonials.subtitle}</p>
+      <div class="relative mt-12">
+        <div id="tslider" class="no-scrollbar flex snap-x snap-mandatory gap-6 overflow-x-auto scroll-smooth pb-2 text-left">
+          {testimonials.items.map((t) => (
+            <div class="snap-start shrink-0 basis-[86%] rounded-2xl border border-gray-100 p-8 sm:basis-[46%] lg:basis-[31%]">
+              <div class="font-serif text-5xl leading-none text-brand/50">&ldquo;</div>
+              <p class="mt-2 italic text-gray-600">{t.quote}</p>
+              <div class="mt-5">
+                <div class="font-semibold text-charcoal-900">{t.name}</div>
+                <div class="text-sm text-brand">{t.company}</div>
+              </div>
+            </div>
+          ))}
+        </div>
+        <div class="mt-7 flex justify-center gap-3">
+          <button type="button" data-slide="prev" aria-label="Previous testimonial" class="flex h-11 w-11 items-center justify-center rounded-full border border-gray-200 text-charcoal-900 transition hover:border-brand hover:bg-brand hover:text-white">&larr;</button>
+          <button type="button" data-slide="next" aria-label="Next testimonial" class="flex h-11 w-11 items-center justify-center rounded-full border border-gray-200 text-charcoal-900 transition hover:border-brand hover:bg-brand hover:text-white">&rarr;</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <CtaBand />
+</Layout>
+
+<style>
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+  .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+</style>
+
+<script>
+  const slider = document.getElementById('tslider');
+  if (slider) {
+    const card = slider.querySelector('div');
+    const step = () => (card ? card.getBoundingClientRect().width + 24 : slider.clientWidth);
+    document.querySelectorAll('[data-slide]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const dir = (btn as HTMLElement).dataset.slide === 'next' ? 1 : -1;
+        slider.scrollBy({ left: dir * step(), behavior: 'smooth' });
+      });
+    });
+  }
+</script>

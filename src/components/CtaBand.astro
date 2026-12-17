@@ -1,0 +1,13 @@
+---
+import data from '../data/data.json';
+const { cta } = data;
+---
+<section class="bg-gradient-to-br from-brand to-brand-light text-white">
+  <div class="container py-16 text-center">
+    <h2 class="text-2xl md:text-4xl font-bold">{cta.title}</h2>
+    <p class="mx-auto mt-3 max-w-xl opacity-95">{cta.subtitle}</p>
+    <a href={cta.button.href} class="mt-7 inline-block rounded-full bg-charcoal-900 px-8 py-3.5 font-semibold text-white transition hover:bg-black">
+      {cta.button.label}
+    </a>
+  </div>
+</section>

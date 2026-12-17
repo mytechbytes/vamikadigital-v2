@@ -1,0 +1,11 @@
+---
+interface Props { title: string; subtitle?: string; }
+const { title, subtitle } = Astro.props;
+---
+<section class="relative overflow-hidden bg-gradient-to-br from-charcoal-800 via-charcoal to-charcoal-900 text-white">
+  <div class="absolute -right-24 -top-24 h-80 w-80 rounded-full bg-brand opacity-20 blur-2xl"></div>
+  <div class="container relative z-10 py-20 md:py-24">
+    <h1 class="text-3xl md:text-5xl font-extrabold leading-tight">{title}</h1>
+    {subtitle && <p class="mt-4 max-w-2xl text-lg text-gray-300">{subtitle}</p>}
+  </div>
+</section>

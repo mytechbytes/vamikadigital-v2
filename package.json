@@ -1,0 +1,22 @@
+{
+  "name": "vamika-digital",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Vamika Digital Pvt. Ltd. — official website (Astro + Tailwind)",
+  "scripts": {
+    "dev": "astro dev",
+    "start": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "deploy": "npm run build && wrangler pages deploy dist --project-name=vamika-digital"
+  },
+  "dependencies": {
+    "astro": "^4.16.18"
+  },
+  "devDependencies": {
+    "@astrojs/tailwind": "^5.1.4",
+    "tailwindcss": "^3.4.17",
+    "sharp": "^0.33.5",
+    "wrangler": "^3.99.0"
+  }
+}

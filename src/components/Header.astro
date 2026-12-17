@@ -1,0 +1,47 @@
+---
+import data from '../data/data.json';
+const { site } = data;
+const path = Astro.url.pathname;
+const isActive = (href: string) => (href === '/' ? path === '/' : path.startsWith(href));
+---
+<header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-gray-100">
+  <div class="container flex items-center justify-between h-[74px]">
+    <a href="/" class="flex items-center">
+      <img src={site.logo} alt={site.logoAlt} class="h-10 w-auto" />
+    </a>
+
+    <!-- Desktop nav -->
+    <nav class="hidden md:flex items-center gap-8">
+      {site.nav.map((item) => (
+        <a
+          href={item.href}
+          class={`text-sm font-medium transition hover:text-brand ${isActive(item.href) ? 'text-brand' : 'text-charcoal'}`}
+        >
+          {item.label}
+        </a>
+      ))}
+      <a href={site.cta.href} class="rounded-full bg-brand px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-brand-dark">
+        {site.cta.label}
+      </a>
+    </nav>
+
+    <!-- Mobile burger -->
+    <button id="burger" aria-label="Menu" class="md:hidden flex flex-col gap-1.5 p-2">
+      <span class="block h-0.5 w-6 bg-charcoal rounded"></span>
+      <span class="block h-0.5 w-6 bg-charcoal rounded"></span>
+      <span class="block h-0.5 w-6 bg-charcoal rounded"></span>
+    </button>
+  </div>
+
+  <!-- Mobile menu -->
+  <nav id="mobile-menu" class="hidden md:hidden border-t border-gray-100 bg-white px-5 pb-5">
+    {site.nav.map((item) => (
+      <a href={item.href} class={`block py-3 border-b border-gray-100 font-medium ${isActive(item.href) ? 'text-brand' : 'text-charcoal'}`}>
+        {item.label}
+      </a>
+    ))}
+    <a href={site.cta.href} class="mt-4 block rounded-full bg-brand px-5 py-3 text-center font-semibold text-white">
+      {site.cta.label}
+    </a>
+  </nav>
+</header>

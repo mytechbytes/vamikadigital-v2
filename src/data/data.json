@@ -1,0 +1,189 @@
+{
+  "site": {
+    "name": "Vamika Digital Pvt. Ltd.",
+    "shortName": "Vamika Digital",
+    "domain": "https://vamikadigital.com",
+    "logo": "/images/logo.png",
+    "logoAlt": "Vamika Digital Pvt. Ltd. logo",
+    "tagline": "Website & Software Development Company in India",
+    "description": "Vamika Digital Pvt. Ltd. is a results-driven web and software development company in India offering website design, custom software, mobile app development, e-commerce, branding and SEO/PPC/SMO services.",
+    "keywords": "website development company india, software development company india, mobile app development, website designing company india, ecommerce development, SEO PPC SMO services, UI UX design, branding",
+    "nav": [
+      { "label": "Home", "href": "/" },
+      { "label": "About", "href": "/about" },
+      { "label": "Services", "href": "/services" },
+      { "label": "Projects", "href": "/projects" },
+      { "label": "Contact", "href": "/contact" }
+    ],
+    "cta": { "label": "Get a Quote", "href": "/contact" }
+  },
+
+  "contact": {
+    "email": "sales@vamikadigital.com",
+    "emailNote": "Add your business email address",
+    "address": "A-53A, Shyam Park Extension, Sahibabad, Ghaziabad",
+    "addressNote": "Add your office address",
+    "formEndpoint": "",
+    "formNote": "Paste a Formspree (or similar) endpoint URL here to receive messages.",
+    "social": {
+      "facebook": "",
+      "instagram": "",
+      "linkedin": "",
+      "twitter": ""
+    }
+  },
+
+  "home": {
+    "hero": {
+      "titleLead": "Great ideas deserve to be",
+      "titleAccent": "built, launched and ranked.",
+      "subtitle": "Vamika Digital Pvt. Ltd. is a web and software development company in India that turns your ideas into high-performing websites, custom software and mobile apps — backed by design, SEO and marketing that drive real results.",
+      "primaryCta": { "label": "Start Your Project", "href": "/contact" },
+      "secondaryCta": { "label": "Explore Services", "href": "/services" },
+      "image": "/images/hero.svg",
+      "imageAlt": "Vamika Digital development team at work"
+    },
+    "stats": [
+      { "value": "6+", "label": "Projects Delivered" },
+      { "value": "100%", "label": "Client Focused" },
+      { "value": "7", "label": "Service Lines" },
+      { "value": "24/7", "label": "Support Mindset" }
+    ],
+    "intro": {
+      "eyebrow": "Who We Are",
+      "title": "One of India's most trusted digital partners.",
+      "body": [
+        "Vamika Digital Pvt. Ltd. is a full-service IT company specialising in software development, website development, mobile apps, UI/UX design and social media marketing. Customer satisfaction always comes first.",
+        "We transform ideas into well-run digital businesses and help our clients promote their brand, reach more customers online and grow with confidence — available every working day for non-stop support."
+      ],
+      "slogan": "Happy Clients = Happy Employees = Happy Vamika Digital",
+      "image": "/images/about.svg",
+      "imageAlt": "Collaboration at Vamika Digital"
+    }
+  },
+
+  "about": {
+    "hero": {
+      "title": "About Vamika Digital",
+      "subtitle": "A passionate team turning ideas into websites, software and mobile apps that help brands grow online."
+    },
+    "story": {
+      "eyebrow": "Our Story",
+      "title": "We make ideas happen.",
+      "body": [
+        "It's not about ideas — it's about making ideas happen. Vamika Digital Pvt. Ltd. is a full-service IT company specialising in software development, website development, mobile app development, website and UI design, and social media marketing.",
+        "We put customer satisfaction first, transforming concepts into well-run digital businesses. From the first line of code to the first page of Google, we help our clients promote their brand, reach more customers and grow with confidence.",
+        "Wherever technology goes, we are there — building, refining and shipping products of any complexity."
+      ],
+      "slogan": "Happy Clients = Happy Employees = Happy Vamika Digital",
+      "image": "/images/about-team.svg",
+      "imageAlt": "The Vamika Digital team"
+    },
+    "values": {
+      "eyebrow": "Why Choose Us",
+      "title": "The Principles We Build On",
+      "subtitle": "A disciplined, agile way of working that keeps your project fast, flexible and focused on value.",
+      "items": [
+        { "title": "Rapid Delivery", "body": "We earn customer satisfaction through early and continuous delivery of useful software." },
+        { "title": "Frequent Releases", "body": "Working software shipped in weeks, not months — so you see progress constantly." },
+        { "title": "Motivated Team", "body": "Projects are built around trusted, motivated people who take ownership of outcomes." },
+        { "title": "Clear Measurement", "body": "Working software is our primary measure of progress — not slideware or promises." },
+        { "title": "Design Excellence", "body": "Constant attention to technical excellence and good design keeps products reliable." },
+        { "title": "Change Is Welcome", "body": "We embrace changing requirements — even late in development — to give you an edge." },
+        { "title": "Close Collaboration", "body": "Business teams and developers work together daily for clear, aligned communication." },
+        { "title": "Sustainable & Simple", "body": "A steady, maintainable pace and a focus on simplicity — maximising the work not done." }
+      ]
+    }
+  },
+
+  "services": {
+    "hero": {
+      "title": "Our Services",
+      "subtitle": "End-to-end digital solutions — from the first line of code to the first page of Google."
+    },
+    "eyebrow": "What We Do",
+    "title": "End-to-End Digital Solutions",
+    "subtitle": "We design, build and grow digital products of any complexity.",
+    "items": [
+      {
+        "icon": "code",
+        "title": "Software Development",
+        "body": "Custom, scalable software built for businesses of every size — from lean startups to global enterprises — engineered to grow with you.",
+        "image": "/images/services/software.svg"
+      },
+      {
+        "icon": "monitor",
+        "title": "Web Development",
+        "body": "A skilled team that builds websites and web applications of any complexity — fast, secure and ready to scale with your business.",
+        "image": "/images/services/web-dev.svg"
+      },
+      {
+        "icon": "pen",
+        "title": "Web Design",
+        "body": "Responsive, retina-ready designs that look flawless on every screen — phone, tablet and desktop — and keep visitors engaged.",
+        "image": "/images/services/web-design.svg"
+      },
+      {
+        "icon": "globe",
+        "title": "Branding & Identity",
+        "body": "Memorable logos and graphics that bridge strategy and creativity, giving your brand a distinct voice that customers remember.",
+        "image": "/images/services/branding.svg"
+      },
+      {
+        "icon": "search",
+        "title": "SEO, PPC & SMO",
+        "body": "Higher search rankings and targeted traffic through proven SEO, pay-per-click and social media optimisation that deliver measurable growth.",
+        "image": "/images/services/seo.svg"
+      },
+      {
+        "icon": "mobile",
+        "title": "Mobile App Development",
+        "body": "Android and iOS apps tailored to your business goals — built with full transparency and guaranteed value at every milestone.",
+        "image": "/images/services/mobile.svg"
+      },
+      {
+        "icon": "cart",
+        "title": "E-Commerce & CMS",
+        "body": "Online stores and easy-to-manage CMS websites that let you sell, update content and run your business without technical hassle.",
+        "image": "/images/services/ecommerce.svg"
+      }
+    ]
+  },
+
+  "projects": {
+    "hero": {
+      "title": "Our Projects",
+      "subtitle": "A selection of websites and digital products we have proudly designed, built and launched for clients around the world."
+    },
+    "eyebrow": "Our Work",
+    "title": "Proud To Have Built",
+    "subtitle": "Explore some of the brands we have helped bring online.",
+    "items": [
+      { "name": "Shree Varnika Edible Products", "category": "Food & FMCG", "summary": "An elegant e-commerce experience for a premium edible silver, gold leaf and saffron brand.", "url": "https://www.shreevarnikaedible.com/", "image": "/images/projects/shree-varnika.jpg" },
+      { "name": "KV Automation", "category": "Industrial Automation", "summary": "A corporate website for a precision machine manufacturer, complete with a live machine monitor.", "url": "https://kvautomation.in/", "image": "/images/projects/kv-automation.jpg" },
+      { "name": "QuickSlips", "category": "SaaS / Web App", "summary": "A free, no-login bill and receipt generator with ready-made PDF templates.", "url": "https://quickslips.mytechbytes.in/", "image": "/images/projects/quickslips.jpg" },
+      { "name": "SmartPrep4U", "category": "Education / EdTech", "summary": "A timed assessment engine with question authoring for schools, corporates and professionals.", "url": "https://smartprep4u.in/", "image": "/images/projects/smartprep4u.jpg" },
+      { "name": "SCME Group", "category": "Corporate", "summary": "A professional corporate website for an engineering and project management group.", "url": "http://www.scmegroup.com/", "image": "/images/projects/scme-group.jpg" },
+      { "name": "Social Buzz", "category": "Digital Marketing", "summary": "A website for a social media and digital marketing agency.", "url": "http://socialbuzz.co.in/", "image": "/images/projects/social-buzz.jpg" }
+    ]
+  },
+
+  "testimonials": {
+    "eyebrow": "Client Love",
+    "title": "Proud To Work With",
+    "subtitle": "Teams around the world trust Vamika Digital to deliver — and to keep delivering.",
+    "items": [
+      { "quote": "Outstanding work and clear, responsive communication from start to finish. The team understood exactly what our brand needed.", "name": "Sharad Gupta", "company": "Co-Founder, Exeliq Tech Solutions", "url": "https://in.linkedin.com/in/sharadgupta12" },
+      { "quote": "They turned our vision into a polished, elegant website. Professional, reliable and a pleasure to work with throughout.", "name": "Tara Shankar Singh", "company": "Founder, Shree Varnika Edible Products", "url": "https://www.shreevarnikaedible.com/" },
+      { "quote": "Excellent delivery and attention to detail at every stage. Dependable, professional and the end result exceeded our expectations.", "name": "Brajesh Kumar Singh", "company": "Founder & Chairman, SCME Group", "url": "https://scmegroup.com/" },
+      { "quote": "Outstanding graphic design and web application work, with communication that was clear and responsive throughout the project.", "name": "Ankur Gupta", "company": "Social Buzz Technologies" },
+      { "quote": "Extremely responsive and easy to work with. They handled the time-zone difference seamlessly and delivered exactly what we needed.", "name": "Shalesh Panday", "company": "Propress India" }
+    ]
+  },
+
+  "cta": {
+    "title": "Have a project? Let's make it happen.",
+    "subtitle": "Tell us your idea and we'll turn it into a website, app or software product your customers will love.",
+    "button": { "label": "Discuss Your Project", "href": "/contact" }
+  }
+}

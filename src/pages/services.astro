@@ -1,0 +1,32 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageHero from '../components/PageHero.astro';
+import Icon from '../components/Icon.astro';
+import CtaBand from '../components/CtaBand.astro';
+import data from '../data/data.json';
+const { services } = data;
+---
+<Layout title="Services" description="Software development, web development & design, mobile apps, branding, e-commerce and SEO/PPC/SMO services from Vamika Digital Pvt. Ltd.">
+  <PageHero title={services.hero.title} subtitle={services.hero.subtitle} />
+
+  <section class="bg-white">
+    <div class="container py-20">
+      <div class="grid gap-7 md:grid-cols-2">
+        {services.items.map((s, i) => (
+          <div class="grid overflow-hidden rounded-2xl border border-gray-100 sm:grid-cols-[1fr_1.3fr]">
+            <div class="flex items-center justify-center bg-brand-soft/40 p-6">
+              <img src={s.image} alt={s.title} class="h-40 w-full object-contain" />
+            </div>
+            <div class="p-7">
+              <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-brand-soft text-brand"><Icon name={s.icon} /></div>
+              <h3 class="mt-4 text-lg font-semibold text-charcoal-900">{s.title}</h3>
+              <p class="mt-2 text-sm text-gray-600">{s.body}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <CtaBand />
+</Layout>
