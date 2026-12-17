@@ -1,0 +1,11 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "vamikadigital-v2",
+  "compatibility_date": "2026-12-17",
+  // Static site: serve the Astro build output as Workers static assets.
+  // No Worker entry-point ("main") is needed for an assets-only deploy.
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page"
+  }
+}

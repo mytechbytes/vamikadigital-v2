@@ -46,22 +46,27 @@ npm run build      # outputs static site to ./dist
 npm run preview    # preview the production build locally
 ```
 
-## Deploy to Cloudflare Pages
+## Deploy to Cloudflare
 
-### Option A — Git (recommended)
-1. Push this repo to GitHub/GitLab.
-2. Cloudflare dashboard → **Workers & Pages → Create → Pages → Connect to Git**.
+This is a static site served via **Workers static assets**. `wrangler.jsonc` points
+Cloudflare at the built `dist/` folder, so no Worker entry-point is required.
+
+### Option A — Git (recommended, Workers Builds)
+1. Push this repo to GitHub.
+2. Cloudflare dashboard → **Workers & Pages → Create → Import a repository** → pick this repo.
 3. Build settings:
-   - **Framework preset:** Astro
    - **Build command:** `npm run build`
-   - **Build output directory:** `dist`
+   - **Deploy command:** `npx wrangler deploy`
    - **Environment variable:** `NODE_VERSION = 20`
-4. Save & Deploy. Every push auto-deploys.
+4. Save & Deploy. Every push to the connected branch auto-deploys.
+
+> Using a classic **Pages** project instead? Set **Build command** `npm run build`
+> and **Build output directory** `dist` (Pages ignores `wrangler.jsonc`).
 
 ### Option B — Direct upload via Wrangler
 ```bash
 npx wrangler login
-npm run deploy     # builds and runs: wrangler pages deploy dist --project-name=vamika-digital
+npm run deploy     # builds, then: wrangler deploy (serves ./dist as static assets)
 ```
 
 ## Regenerate the logo
