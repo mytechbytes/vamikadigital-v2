@@ -23,7 +23,7 @@
     "emailNote": "Add your business email address",
     "address": "A-53A, Shyam Park Extension, Sahibabad, Ghaziabad",
     "addressNote": "Add your office address",
-    "formEndpoint": "",
+    "formEndpoint": "https://prathamdesk.mytechbytes.in",
     "formNote": "Paste a Formspree (or similar) endpoint URL here to receive messages.",
     "social": {
       "facebook": "",
